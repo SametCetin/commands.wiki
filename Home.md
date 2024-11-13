@@ -1,4 +1,4 @@
 # Readme
 
-<https://github.com/SametCetin/commands/wiki/ubuntu‐genel>  
-<https://github.com/SametCetin/commands/wiki/ubuntu‐vmware‐vmmon‐vmnet‐error‐fix>
+- [Ubuntu Genel](https://github.com/SametCetin/commands/blob/main/ubuntu-genel.md)  
+- [Ubuntu Vmware vmmon vmnet error fix](https://github.com/SametCetin/commands/blob/main/ubuntu-vmware-vmmon-vmnet-error-fix.md)  
