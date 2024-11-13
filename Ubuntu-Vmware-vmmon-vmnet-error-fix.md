@@ -1,4 +1,4 @@
-# VMWare-vmmon-vmnet-error-fix
+# VMWare vmmon vmnet error fix
 
 **Run these commands in your terminal**  
 
@@ -6,14 +6,14 @@
 openssl req -new -x509 -newkey rsa:2048 -keyout VMWARE17.priv -outform DER -out VMWARE17.der -nodes -days 36500 -subj "/CN=VMWARE/"
 ```
 
-## Mint
+### Mint
 
 ```bash
 sudo /usr/src/linux-headers-$(uname -r)/scripts/sign-file sha256 ./VMWARE17.priv ./VMWARE17.der $(modinfo -n vmmon)
 sudo /usr/src/linux-headers-$(uname -r)/scripts/sign-file sha256 ./VMWARE17.priv ./VMWARE17.der $(modinfo -n vmnet)
 ```
 
-## Fedora
+### Fedora
 
 ```bash
 sudo /usr/src/kernels/6.7.4-200.fc39.x86_64/scripts/sign-file sha256 ./VMWARE17.priv ./VMWARE17.der $(modinfo -n vmmon)
